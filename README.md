@@ -53,7 +53,7 @@ Real-time headcounts are evaluated against configurable ghat/venue capacities (p
 ## 🏗️ Project Structure
 
 ```text
-crowdshield-india/
+pushkar-drishti-crowd-ai-/
 ├── app.py                     # Main Streamlit Command Dashboard (Live + Simulator)
 ├── pages/
 │   └── all_logs.py            # Paginated Post-Incident Log Archive & Resolution UI
@@ -66,3 +66,40 @@ crowdshield-india/
 ├── models/                    # Auto-populated model weights (yolov8n.pt)
 ├── logs/                      # Auto-created SQLite DB (crowdai_incidents.db)
 └── requirements.txt           # Python dependencies
+```
+
+---
+
+## 🚀 Quick Start
+
+### 1. Clone the Repository
+```bash
+git clone [https://github.com/gabrielchihonde/pushkar-drishti-crowd-ai-.git](https://github.com/gabrielchihonde/pushkar-drishti-crowd-ai-.git)
+cd pushkar-drishti-crowd-ai
+```
+
+### 2. Install Dependencies
+```bash
+python -m venv venv
+source venv/bin/activate        # On Windows: venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+*(Ensure `requirements.txt` includes: `streamlit`, `opencv-python`, `torch`, `numpy`, `pillow`, `ultralytics`, `lwcc`, `pandas`, `yt-dlp`)*
+
+### 3. Run the Command Dashboard
+```bash
+streamlit run app.py
+```
+
+The app will launch at `http://localhost:8501`. Model weights (`yolov8n.pt` and CSRNet `SHA`) download automatically on first run.
+
+---
+
+## 👤 Author
+
+**Gabriel Chihonde**  
+Built for **AI Pushkaralu 2K27** (Adikavi Nannaya University, Rajamahendravaram)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-chihonde-b3b353341)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?logo=github&logoColor=white)](https://github.com/gabrielchihonde)
