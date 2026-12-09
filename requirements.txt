@@ -1,0 +1,10 @@
+torch
+torchvision
+ultralytics
+lwcc
+streamlit
+opencv-python-headless
+pillow
+numpy
+pandas
+yt-dlp
