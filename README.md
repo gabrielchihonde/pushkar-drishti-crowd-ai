@@ -99,6 +99,8 @@ The app will launch at `http://localhost:8501`. Model weights (`yolov8n.pt` and 
 ## 👤 Author
 
 **Gabriel Chihonde**  
+*Cybersecurity & Applied AI Developer*
+
 Built for **AI Pushkaralu 2K27** (Adikavi Nannaya University, Rajamahendravaram)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-chihonde-b3b353341)
